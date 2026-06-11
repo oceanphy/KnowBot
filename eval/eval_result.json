@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-06-04 18:53:59",
+  "config": {
+    "model": "deepseek-v4-pro",
+    "base_url": "https://api.deepseek.com",
+    "rerank_enabled": true,
+    "num_samples": 5,
+    "top_k": 5
+  },
+  "mode_comparison": {
+    "sparse_only": {
+      "label": "Sparse-only (BM25)",
+      "avg_context_recall": 0.8278,
+      "per_sample_recall": [
+        0.9804,
+        0.7611,
+        0.9574,
+        0.4717,
+        0.9683
+      ],
+      "errors": 0
+    },
+    "dense_only": {
+      "label": "Dense-only",
+      "avg_context_recall": 0.9925,
+      "per_sample_recall": [
+        0.9804,
+        0.9823,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "errors": 0
+    },
+    "hybrid_no_rerank": {
+      "label": "Hybrid (no rerank)",
+      "avg_context_recall": 0.9925,
+      "per_sample_recall": [
+        0.9804,
+        0.9823,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "errors": 0
+    },
+    "hybrid_rerank": {
+      "label": "Hybrid+Rerank+Merge",
+      "avg_context_recall": 0.9925,
+      "per_sample_recall": [
+        0.9804,
+        0.9823,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "errors": 0
+    }
+  },
+  "evaluation": {
+    "error": "ragas or datasets not installed",
+    "per_sample": [],
+    "averages": {}
+  },
+  "eval_errors": []
+}
